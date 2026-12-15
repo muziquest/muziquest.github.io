@@ -32,7 +32,7 @@ export default function Modal({ selected, onClose }: Props) {
           <div className="modal-box card p-0">
             <figure className="not-prose">
               <img
-                src={`https://coverartarchive.org/release-group/${selected.id}/front`}
+                src={`https://coverartarchive.org/release-group/${selected.id}/front-500`}
                 alt="Shoes"
               />
             </figure>
