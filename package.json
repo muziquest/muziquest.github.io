@@ -22,7 +22,8 @@
     "lint": "eslint",
     "dev": "next dev",
     "start": "serve out",
-    "build": "next build"
+    "build": "next build",
+    "prebuild": "node scripts/download-artwork.mjs"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "4.3.5",
