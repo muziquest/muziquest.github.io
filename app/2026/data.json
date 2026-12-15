@@ -1,0 +1,90 @@
+{
+  "top12": [
+    {
+      "id": "2180190f-2ef6-4b9e-8f90-ef8cc3179ecd",
+      "artist": "Dry Cleaning",
+      "title": "Secret Love",
+      "rating": 9.1,
+      "tags": ["Post-Brexit post-punk"]
+    },
+    {
+      "id": "528f09cf-2aa9-40b5-ae98-f3564af66fd1",
+      "artist": "Eiafuawn",
+      "title": "Endless Body",
+      "rating": 8.9,
+      "tags": ["Slowcore"]
+    },
+    {
+      "id": "a4ea9974-cd74-429a-b961-bba9c46bd62f",
+      "artist": "Denzel Curry & Kenny Beats",
+      "title": "ii",
+      "rating": 8.6,
+      "tags": ["Hip-hop"]
+    },
+    {
+      "id": "9580e49c-6185-4af1-8089-12982c7859ff",
+      "artist": "蛮蛮车",
+      "title": "马文路 26-5",
+      "rating": 8.5,
+      "tags": ["Indie rock"]
+    },
+    {
+      "id": "ff20e29f-ef49-46aa-b683-741081e51b10",
+      "artist": "Shaking Hand",
+      "title": "Shaking Hand",
+      "rating": 8.4,
+      "tags": ["Indie rock"]
+    },
+    {
+      "id": "a30a22cc-9ea2-4adc-837e-61d152f6ba69",
+      "artist": "Racecourse",
+      "title": "July, December",
+      "rating": 8.3,
+      "tags": ["Indie rock"]
+    },
+    {
+      "id": "1a7ca82d-6bde-44f1-a022-d9f2e82febb0",
+      "artist": "maya ongaku",
+      "title": "Nothing Space Music",
+      "rating": 8.2,
+      "tags": ["Ambient"]
+    },
+    {
+      "id": "cd80d129-cb28-4e70-b4c2-b4ac052cb90e",
+      "artist": "Thundercat",
+      "title": "Distracted",
+      "rating": 8.1,
+      "tags": ["Neo soul", "Psychedelic soul"]
+    },
+    {
+      "id": "b51a2dee-5b33-417f-b92e-98aed1d33ac4",
+      "artist": "GENA",
+      "title": "The Pleasure Is Yours",
+      "rating": 8,
+      "tags": ["Neo soul"]
+    },
+    {
+      "id": "a656a0ec-7c03-4656-981b-4b24b6b119b1",
+      "artist": "Sooj",
+      "title": "Crusher",
+      "rating": 7.7,
+      "tags": ["Slowcore", "Indie rock"]
+    },
+    {
+      "id": "40a8bbb9-667a-4878-beb7-05b4fdffa92d",
+      "artist": "Steve Lacy",
+      "title": "Oh yeah?",
+      "rating": 7.6,
+      "tags": ["R&B"]
+    },
+    {
+      "id": "bd311186-271a-416e-95c1-6c842010d5c1",
+      "artist": "⣎⡇ꉺლ༽இ•̛)ྀ◞ ༎ຶ ༽ৣৢ؞ৢ؞ؖ ꉺლ",
+      "title": "ʅ͡͡͡͡͡͡͡͡͡͡͡(̸̢̛̼̞̭͋ͅ)̸͚̰͛̔̾̀̿͒͂:̴͓̞̑̌̂̆̊͋̀:̸͎̟̯̂̓̌ ҉ ͡ ͞ ͞ ͞ ҉● ࿀ ● ࿀ ● ҉⃝ ⃝͢ ͞ ͘ ͞⃝̕ ͢ ̛ ⃝ ̸ ̡ ͢⃝̧ ͡ ͡ ̀ ̧ ̢⃝͜ ҉ ͞ ͞ ⃝͞ ͞ ͡⃝ ⃝҉҈҉҈҉҈҉҈҉҈҉ :̶̢͙͙͕̠̩͆(̷̮͍͚̫͚͂̍)̵̳̗̊( ̟̞̝̜̙̘̗̖҉̵̴̨̧̢̡̼̻̺̹̳̲̱̰̯̮̭̬̫̪̩̦̥",
+      "rating": 7.5,
+      "tags": ["Electronic"]
+    }
+  ],
+  "shoutouts": [],
+  "rotations": []
+}

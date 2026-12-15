@@ -21,7 +21,7 @@ export default function Reamp2025() {
 
   return (
     <>
-      <h1>2025 Reamp ▶</h1>
+      <h1>2025 Reamp 💿</h1>
 
       <h2>Top 5 Albums of 2025</h2>
 

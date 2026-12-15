@@ -8,7 +8,8 @@ export default function Sidebar() {
     <ul className="menu text-lg bg-base-100 min-h-full w-80 p-4">
       <SideLink href="/">Home</SideLink>
       <div className="divider text-neutral-content">Reamps</div>
-      <SideLink href="/2025">2025</SideLink>
+      <SideLink href="/2026">2026 📀</SideLink>
+      <SideLink href="/2025">2025 💿</SideLink>
     </ul>
   );
 }
