@@ -5,84 +5,113 @@
       "artist": "Dry Cleaning",
       "title": "Secret Love",
       "rating": 9.1,
-      "tags": ["Post-Brexit post-punk"]
+      "tags": ["Post-Brexit post-punk"],
+      "note": [
+        "今年 1 月 8 号在成都不快进唱片（Streaming Records）的首发试听会上买到了 Apricot 彩胶，在 10 月 6 号北京福浪（Fullof）听到了他们的专场演出。",
+        "Dry Cleaning 就是 2010 至 2020 年代最好的乐队，没有之一。",
+        "四个人各司其职，躁动的贝斯，呼啸自由的吉他，爽朗的 riff，怪诞跳动的鼓声，本身已就组合成了色彩亮丽的后朋克音乐，而再加上全世界风格最独特的 talk-singing 之声，Dry Cleaning 就是这个时代关于“乐队”这一有机体的完美定义和诠释。"
+      ]
     },
     {
       "id": "528f09cf-2aa9-40b5-ae98-f3564af66fd1",
       "artist": "Eiafuawn",
       "title": "Endless Body",
       "rating": 8.9,
-      "tags": ["Slowcore"]
+      "tags": ["Slowcore"],
+      "note": [
+        "时隔 20 年的全新作品，依旧是原声吉他作为铺垫的经典 Eiafuawn 之声，即使我并不喜欢原声吉他，但是 Eiafuawn 对原声吉他的把控恰到好处，整体依旧是电吉他琶音作为主角，铺张出富有魔力的吉他噪音。"
+      ]
     },
     {
       "id": "a4ea9974-cd74-429a-b961-bba9c46bd62f",
       "artist": "Denzel Curry & Kenny Beats",
       "title": "ii",
       "rating": 8.6,
-      "tags": ["Hip-hop"]
+      "tags": ["Hip-hop"],
+      "note": [
+        "“我知道 Denzel 会如何像以前那样让我惊喜，但是这是一张关于三十岁的专辑，我向 Denzel 施加了压力，我们彼此之间必须要突破自身的局限，我们必须要在这张专辑里找到新的东西。”",
+        "Kenny Beats 在 Anthony Fantano 的访谈节目《A Perfect Interview》上如是说到。"
+      ]
     },
     {
       "id": "9580e49c-6185-4af1-8089-12982c7859ff",
       "artist": "蛮蛮车",
       "title": "马文路 26-5",
       "rating": 8.5,
-      "tags": ["Indie rock"]
+      "tags": ["Indie rock"],
+      "note": ["更适合中国宝宝的 Stereolab。"]
     },
     {
       "id": "ff20e29f-ef49-46aa-b683-741081e51b10",
       "artist": "Shaking Hand",
       "title": "Shaking Hand",
       "rating": 8.4,
-      "tags": ["Indie rock"]
+      "tags": ["Indie rock"],
+      "note": [
+        "有些 indie，有些 post-rock，更留有些 slowcore，这支年轻的乐队以 Women 同名歌曲《Shaking Hand》为名，虽然并没有 Women 式的撕裂和喧闹（jangle），他们的情感缓慢地铺垫，逐渐地萌发出突破传统三大件的奇妙混响。"
+      ]
     },
     {
       "id": "a30a22cc-9ea2-4adc-837e-61d152f6ba69",
       "artist": "Racecourse",
       "title": "July, December",
       "rating": 8.3,
-      "tags": ["Indie rock"]
+      "tags": ["Emo"],
+      "note": ["大胆而极简的合成器音色像水果刀一样切开似甜橙一般的 emo 声响。"]
     },
     {
       "id": "1a7ca82d-6bde-44f1-a022-d9f2e82febb0",
       "artist": "maya ongaku",
       "title": "Nothing Space Music",
       "rating": 8.2,
-      "tags": ["Ambient"]
+      "tags": ["Ambient"],
+      "note": ["一副平静的油画。"]
     },
     {
       "id": "cd80d129-cb28-4e70-b4c2-b4ac052cb90e",
       "artist": "Thundercat",
       "title": "Distracted",
       "rating": 8.1,
-      "tags": ["Neo soul", "Psychedelic soul"]
+      "tags": ["Neo soul", "Psychedelic soul"],
+      "note": ["《Walking on the Moon》延续上一张专辑的《Interstellar Love》。"]
     },
     {
       "id": "b51a2dee-5b33-417f-b92e-98aed1d33ac4",
       "artist": "GENA",
       "title": "The Pleasure Is Yours",
       "rating": 8,
-      "tags": ["Neo soul"]
+      "tags": ["Neo soul"],
+      "note": ["像是女版 NxWorries 但是更具惊喜，更富有多样性。"]
     },
     {
       "id": "a656a0ec-7c03-4656-981b-4b24b6b119b1",
       "artist": "Sooj",
       "title": "Crusher",
       "rating": 7.7,
-      "tags": ["Slowcore", "Indie rock"]
+      "tags": ["Slowcore", "Indie rock"],
+      "note": [
+        "更像是 Duster 吉他手 Canaan Amber 领衔的作品，中规中矩的 slowcore 音乐，但比 Duster 最近几张专辑的情绪色彩更加丰富。"
+      ]
     },
     {
       "id": "40a8bbb9-667a-4878-beb7-05b4fdffa92d",
       "artist": "Steve Lacy",
       "title": "Oh yeah?",
       "rating": 7.6,
-      "tags": ["R&B"]
+      "tags": ["R&B"],
+      "note": [
+        "在《Nice Shoes》和《the feeling》单曲发行时，觉得这会是一张 10/10 的专辑，可惜了只有这几首耐听……"
+      ]
     },
     {
       "id": "bd311186-271a-416e-95c1-6c842010d5c1",
       "artist": "⣎⡇ꉺლ༽இ•̛)ྀ◞ ༎ຶ ༽ৣৢ؞ৢ؞ؖ ꉺლ",
       "title": "ʅ͡͡͡͡͡͡͡͡͡͡͡(̸̢̛̼̞̭͋ͅ)̸͚̰͛̔̾̀̿͒͂:̴͓̞̑̌̂̆̊͋̀:̸͎̟̯̂̓̌ ҉ ͡ ͞ ͞ ͞ ҉● ࿀ ● ࿀ ● ҉⃝ ⃝͢ ͞ ͘ ͞⃝̕ ͢ ̛ ⃝ ̸ ̡ ͢⃝̧ ͡ ͡ ̀ ̧ ̢⃝͜ ҉ ͞ ͞ ⃝͞ ͞ ͡⃝ ⃝҉҈҉҈҉҈҉҈҉҈҉ :̶̢͙͙͕̠̩͆(̷̮͍͚̫͚͂̍)̵̳̗̊( ̟̞̝̜̙̘̗̖҉̵̴̨̧̢̡̼̻̺̹̳̲̱̰̯̮̭̬̫̪̩̦̥",
       "rating": 7.5,
-      "tags": ["Electronic"]
+      "tags": ["Electronic"],
+      "note": [
+        "一度需要靠搜索“OOOOOOOO”（八个 O）才能收听到的专辑，这张专辑的官方别名叫“wingdings”。概念比音乐本身要好的一张电子专辑。"
+      ]
     }
   ],
   "shoutouts": [
@@ -91,21 +120,23 @@
       "artist": "Atlas Sound",
       "title": "Thanatos",
       "rating": 6.1,
-      "tags": ["Indie rock", "Shoegaze"]
+      "tags": ["Indie pop"]
     },
     {
       "id": "05605291-fd28-4cf9-86d3-353d058f87bc",
       "artist": "DOMi & JD BECK",
       "title": "YOU ASKED!",
       "rating": 7,
-      "tags": ["Jazz"]
+      "tags": ["Jazz"],
+      "note": ["是的，伴奏版本要比正式版本要好些……"]
     },
     {
       "id": "0053519b-1604-42b6-b744-37ea4923a553",
       "artist": "DIIV",
       "title": "ZIRP!",
       "rating": 6.8,
-      "tags": ["Indie rock", "Shoegaze"]
+      "tags": ["Indie rock", "Shoegaze"],
+      "note": ["整体比较混乱，喜欢《Kid》这首单曲。"]
     },
     {
       "id": "8b4e74b2-4eea-4376-b126-58fa190e0a78",
@@ -226,7 +257,8 @@
       "artist": "Women",
       "title": "Women",
       "rating": 8.6,
-      "tags": ["Indie rock"]
+      "tags": ["Indie rock"],
+      "note": ["尝试以 emo 风格的角度收听《Shaking Hand》，会有极大的惊喜。"]
     },
     {
       "id": "9c0abab8-6c9d-35c5-baaf-7c388549bf01",
@@ -249,21 +281,26 @@
       "artist": "DOMi & JD BECK",
       "title": "WHO ASKED?",
       "rating": 5.5,
-      "tags": ["Jazz"]
+      "tags": ["Jazz"],
+      "note": ["人声极度混乱。"]
     },
     {
       "id": "c444725d-106b-463c-bb8c-b9057d861980",
       "artist": "Knats",
       "title": "A Great Day in Newcastle",
       "rating": 2,
-      "tags": ["Jazz"]
+      "tags": ["Jazz"],
+      "note": ["人声毁了一切，不明白为什么不像上一张那样做纯器乐爵士。"]
     },
     {
       "id": "95f25301-da18-4fe9-9445-8dc453adfe78",
       "artist": "deathcrash",
       "title": "Somersaults",
       "rating": 3,
-      "tags": ["Indie rock"]
+      "tags": ["Indie rock"],
+      "note": [
+        "曾经是极具色彩的 post-rock 和 slowcore 乐队，忽然变成了烂大街 indie rock 风格。"
+      ]
     }
   ]
 }

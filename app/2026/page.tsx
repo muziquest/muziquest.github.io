@@ -35,7 +35,7 @@ export default function Reamp2026() {
 
       {cards(data.rotations)}
 
-      <h2>Disappointed :(</h2>
+      <h2>Disappointed 😢</h2>
 
       {cards(data.disappointed)}
 

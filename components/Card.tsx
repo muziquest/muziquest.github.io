@@ -6,6 +6,7 @@ export interface ReleaseGroup {
   title: string;
   rating: number;
   tags: string[];
+  note?: string[];
 }
 
 interface Props {

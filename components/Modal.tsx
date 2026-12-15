@@ -30,16 +30,19 @@ export default function Modal({ selected, onClose }: Props) {
     <dialog ref={ref} onClose={onClose} className="modal">
       {selected && (
         <>
-          <div className="modal-box card p-0">
-            <figure className="not-prose">
-              <Image
-                src={`/musicbrainz/${selected.id}/front-500`}
-                alt={`${selected.artist} - ${selected.title}`}
-                width={500}
-                height={500}
-              />
-            </figure>
-            <div className="card-body pt-0">
+          <div className="modal-box card flex flex-col overflow-hidden p-0">
+            <div className="not-prose shrink-0">
+              <figure>
+                <Image
+                  src={`/musicbrainz/${selected.id}/front-500`}
+                  alt={`${selected.artist} - ${selected.title}`}
+                  width={500}
+                  height={500}
+                  className="h-auto w-full max-h-[70vh] object-contain"
+                />
+              </figure>
+            </div>
+            <div className="card-body pt-0 min-h-0 overflow-y-auto">
               <h2 className="card-title">
                 {selected.artist}
                 <span className="text-neutral-content">-</span>
@@ -56,6 +59,13 @@ export default function Modal({ selected, onClose }: Props) {
                   {tag}
                 </div>
               ))}
+              {selected.note && selected.note.length > 0 && (
+                <article className="prose mt-4 max-w-none">
+                  {selected.note.map((paragraph, i) => (
+                    <p key={i}>{paragraph}</p>
+                  ))}
+                </article>
+              )}
             </div>
           </div>
           <form method="dialog" className="modal-backdrop">

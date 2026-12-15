@@ -20,6 +20,7 @@
   "scripts": {
     "fmt": "prettier -w . --ignore-path .gitignore",
     "lint": "eslint",
+    "predev": "node scripts/download-artwork.mjs",
     "dev": "next dev",
     "start": "serve out",
     "build": "next build",
