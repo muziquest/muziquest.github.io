@@ -85,6 +85,185 @@
       "tags": ["Electronic"]
     }
   ],
-  "shoutouts": [],
-  "rotations": []
+  "shoutouts": [
+    {
+      "id": "9a0deac2-de8d-42cf-a220-ca24d7d4aa19",
+      "artist": "Atlas Sound",
+      "title": "Thanatos",
+      "rating": 7,
+      "tags": ["Indie rock", "Shoegaze"]
+    },
+    {
+      "id": "05605291-fd28-4cf9-86d3-353d058f87bc",
+      "artist": "DOMi & JD BECK",
+      "title": "YOU ASKED!",
+      "rating": 7,
+      "tags": ["Jazz"]
+    },
+    {
+      "id": "0053519b-1604-42b6-b744-37ea4923a553",
+      "artist": "DIIV",
+      "title": "ZIRP!",
+      "rating": 7,
+      "tags": ["Indie rock", "Shoegaze"]
+    },
+    {
+      "id": "8b4e74b2-4eea-4376-b126-58fa190e0a78",
+      "artist": "Karate Boogaloo",
+      "title": "Access All Areas",
+      "rating": 7,
+      "tags": ["Jazz"]
+    },
+    {
+      "id": "cd08a906-e941-419a-80d0-3ab1c554c1f1",
+      "artist": "Surprise Chef",
+      "title": "Frogs in a Pond",
+      "rating": 7,
+      "tags": ["Jazz"]
+    },
+    {
+      "id": "c2e68749-0aef-4fdc-adae-c42050c64f6b",
+      "artist": "Chat Pile",
+      "title": "Who Loves the Sun",
+      "rating": 7,
+      "tags": ["Noise rock", "Sludge metal"]
+    },
+    {
+      "id": "c573b24a-af6a-40d3-aec2-0ecebe44e60f",
+      "artist": "Twisted Teens",
+      "title": "Florida Water Blues",
+      "rating": 7,
+      "tags": ["Garage punk", "Slacker rock"]
+    },
+    {
+      "id": "47230fe6-6417-4ce3-8f4d-687d2ba15461",
+      "artist": "Helvetia",
+      "title": "gladness III",
+      "rating": 7,
+      "tags": ["Indie rock"]
+    },
+    {
+      "id": "580b7c85-e72c-4e2e-accb-286c18c60de2",
+      "artist": "My New Band Believe",
+      "title": "My New Band Believe",
+      "rating": 7,
+      "tags": ["Art rock"]
+    },
+    {
+      "id": "c5ce019e-29aa-4c9b-aad6-5c5dce8d0e20",
+      "artist": "Hiding Places",
+      "title": "The Secret to Good Living",
+      "rating": 7,
+      "tags": ["Indie rock", "Slowcore"]
+    },
+    {
+      "id": "4bda26e0-ec3a-4a4c-96ab-204b521ead38",
+      "artist": "PISS",
+      "title": "you made me / skin on linen",
+      "rating": 7,
+      "tags": ["Punk", "Noise rock"]
+    },
+    {
+      "id": "bf8f391b-3b13-47c5-a73b-0e1b94167153",
+      "artist": "Shintaro Sakamoto",
+      "title": "Yoo-hoo",
+      "rating": 7,
+      "tags": ["Rock"]
+    }
+  ],
+  "rotations": [
+    {
+      "id": "68b54724-5ff5-305e-a01b-2138f772ea9e",
+      "artist": "C-Clamp",
+      "title": "Longer Waves",
+      "rating": 8,
+      "tags": ["Alternative"]
+    },
+    {
+      "id": "9c668047-ef70-4608-88ea-3f1fd1c1ff40",
+      "artist": "Slint",
+      "title": "Tweez (tweethan mix)",
+      "rating": 8,
+      "tags": ["Post-rock"]
+    },
+    {
+      "id": "517cbfb2-2279-4af9-8ca7-1c4c1a444925",
+      "artist": "Fela Kuti",
+      "title": "Zombie",
+      "rating": 8,
+      "tags": ["Afrobeat", "Jazz"]
+    },
+    {
+      "id": "ffd3552b-5f7e-4c52-b5e5-cfcac3822561",
+      "artist": "125, Rue Montmartre",
+      "title": "Discography",
+      "rating": 8,
+      "tags": ["Emo"]
+    },
+    {
+      "id": "7dbd830f-ee2d-3624-a548-359e164d92d1",
+      "artist": "Tom Verlaine",
+      "title": "Dreamtime",
+      "rating": 8,
+      "tags": ["Art rock", "Post-punk"]
+    },
+    {
+      "id": "f288a432-730b-3271-8767-950621683b46",
+      "artist": "Tom Verlaine",
+      "title": "Words From the Front",
+      "rating": 8,
+      "tags": ["Alternative rock", "Post-punk"]
+    },
+    {
+      "id": "1b6f453c-0889-473e-b6cf-6bb559928f25",
+      "artist": "Alex G",
+      "title": "Race",
+      "rating": 8,
+      "tags": ["Bedroom pop", "Lo-fi"]
+    },
+    {
+      "id": "24f48c6e-8298-3dcf-992c-d3dc07d00a43",
+      "artist": "Women",
+      "title": "Women",
+      "rating": 8,
+      "tags": ["Indie rock", "Noise rock"]
+    },
+    {
+      "id": "9c0abab8-6c9d-35c5-baaf-7c388549bf01",
+      "artist": "Ethel Meserve",
+      "title": "Spelling the Names",
+      "rating": 8,
+      "tags": ["Rock"]
+    },
+    {
+      "id": "25e7598e-fac0-47d2-82c5-fad040f8d6a3",
+      "artist": "Duster",
+      "title": "Moods, Modes",
+      "rating": 8,
+      "tags": ["Slowcore", "Shoegaze"]
+    }
+  ],
+  "disappointed": [
+    {
+      "id": "434e92cd-9f07-45cb-b742-090c0e4e6f42",
+      "artist": "DOMi & JD BECK",
+      "title": "WHO ASKED?",
+      "rating": 5,
+      "tags": ["Jazz"]
+    },
+    {
+      "id": "c444725d-106b-463c-bb8c-b9057d861980",
+      "artist": "Knats",
+      "title": "A Great Day in Newcastle",
+      "rating": 5,
+      "tags": ["Jazz fusion"]
+    },
+    {
+      "id": "95f25301-da18-4fe9-9445-8dc453adfe78",
+      "artist": "deathcrash",
+      "title": "Somersaults",
+      "rating": 5,
+      "tags": ["Indie rock"]
+    }
+  ]
 }
